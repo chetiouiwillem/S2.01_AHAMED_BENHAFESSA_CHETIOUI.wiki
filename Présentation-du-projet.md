@@ -1,4 +1,7 @@
 # Bienvenue dans notre projet Bomber Man en JAVAFX
+
+## Structure du projet
+
 ```
 Projet/
 |-- README.md
