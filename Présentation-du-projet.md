@@ -1,6 +1,6 @@
 # Bienvenue dans notre projet Bomber Man en JAVAFX
 
-## Structure du projet
+## 1/ Structure du projet
 
 ```
 Projet/
