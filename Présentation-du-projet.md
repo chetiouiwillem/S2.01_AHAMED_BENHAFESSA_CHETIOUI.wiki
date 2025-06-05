@@ -1,0 +1,31 @@
+# Bienvenue dans notre projet Bomber Man en JAVAFX
+```
+Projet/
+|-- README.md
+|   |-- documentation/
+|       |-- index
+|       |--- utilisation
+|       |-- ...
+|   |-- data/
+|   |-- src/
+        |-- main/
+            |-- java/
+                |-- jeu/
+                    |-- personnage/
+                        |-- joueur
+                        |-- bot
+                    |-- objets/
+                        |-- bombe
+                        |-- bombe (autre type on verra)
+                    |-- terrain/
+                        |-- mûre_destructible
+                        |-- mûre_indestructible
+                |-- UI/
+                    |-- menu
+                    |-- jeu
+                    |-- theme/
+                        |-- theme1
+                        |-- theme2
+                        |-- ...
+                        |-- default
+```
